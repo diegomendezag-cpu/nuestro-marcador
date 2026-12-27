@@ -1,9 +1,11 @@
-// 1) Pega aquí la configuración de tu proyecto Firebase (ver README.md).
 const firebaseConfig = {
-  apiKey: "PEGA_AQUI_TU_API_KEY",
-  authDomain: "PEGA_AQUI_TU_PROYECTO.firebaseapp.com",
-  projectId: "PEGA_AQUI_TU_PROJECT_ID",
-  appId: "PEGA_AQUI_TU_APP_ID"
+  apiKey: "AIzaSyDWgXc815SSOV4N41DttykiOl3WM_0CR_I",
+  authDomain: "nuestro-marcador.firebaseapp.com",
+  projectId: "nuestro-marcador",
+  storageBucket: "nuestro-marcador.firebasestorage.app",
+  messagingSenderId: "275810663996",
+  appId: "1:275810663996:web:f0ef79ff21df86abe88d39",
+  measurementId: "G-L1T46RTH6V"
 };
 
 import { initializeApp } from "https://www.gstatic.com/firebasejs/10.12.5/firebase-app.js";
