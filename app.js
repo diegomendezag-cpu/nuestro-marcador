@@ -126,7 +126,7 @@ function bind() {
     }
   });
 
-  $("copyLink").onclick = async () => {
+    $("copyLink").onclick = async () => {
     try {
       await navigator.clipboard.writeText(location.href);
       $("copyLink").textContent = "¡Copiado!";
@@ -138,6 +138,7 @@ function bind() {
     }
   };
 
+}
 
 bind();
 render();
