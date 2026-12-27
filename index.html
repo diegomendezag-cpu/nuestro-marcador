@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fff1f6">
+  <title>Nuestro marcador ♡</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="shell">
+    <header class="top">
+      <div class="sparkle">✦ ♡ ✦</div>
+      <p class="eyebrow">UN JUEGUITO PARA DOS</p>
+      <h1>Nuestro marcador</h1>
+      <p class="subtitle">Un puntito a la vez, juntos. ♡</p>
+      <div class="room-line">
+        <span id="roomLabel">Sala: creando…</span>
+        <button id="copyLink" class="tiny-button" type="button">Copiar enlace</button>
+      </div>
+    </header>
+
+    <section class="score-grid" aria-label="Marcador">
+      <article class="player-card pink">
+        <div class="avatar">♡</div>
+        <label for="name1">Nombre de la persona 1</label>
+        <input id="name1" maxlength="24" value="Jugador 1">
+        <div class="score" id="score1">0</div>
+        <div class="score-caption">PUNTOS</div>
+        <div class="actions">
+          <button class="add" id="plus1" type="button">+1 punto</button>
+          <button class="subtract" id="minus1" type="button">−1</button>
+        </div>
+      </article>
+
+      <div class="heart-divider">♡</div>
+
+      <article class="player-card lilac">
+        <div class="avatar">✿</div>
+        <label for="name2">Nombre de la persona 2</label>
+        <input id="name2" maxlength="24" value="Jugador 2">
+        <div class="score" id="score2">0</div>
+        <div class="score-caption">PUNTOS</div>
+        <div class="actions">
+          <button class="add" id="plus2" type="button">+1 punto</button>
+          <button class="subtract" id="minus2" type="button">−1</button>
+        </div>
+      </article>
+    </section>
+
+    <section class="status-card">
+      <span class="status-icon">୨୧</span>
+      <p id="leader">¡Empate por ahora!</p>
+      <small id="roundLabel">Ronda 1</small>
+    </section>
+
+    <section class="bottom-controls">
+      <button id="nextRound" class="secondary" type="button">Siguiente ronda ↗</button>
+      <button id="reset" class="reset" type="button">Reiniciar marcador</button>
+    </section>
+
+    <details class="settings">
+      <summary>Personalizar marcador ♡</summary>
+      <div class="settings-inner">
+        <label for="accent">Color de acento</label>
+        <select id="accent">
+          <option value="rose">Rosa empolvado</option>
+          <option value="lavender">Lavanda</option>
+          <option value="peach">Durazno</option>
+          <option value="mint">Verde menta</option>
+        </select>
+        <p class="hint">Los nombres y los puntos también se pueden editar directamente en las tarjetas.</p>
+      </div>
+    </details>
+
+    <footer>hecho con cariño · cada punto cuenta ♡</footer>
+    <p id="connection" class="connection">Preparando el marcador…</p>
+  </main>
+
+  <dialog id="confirmReset">
+    <form method="dialog">
+      <h2>¿Empezamos de cero? ♡</h2>
+      <p>Esto reiniciará los puntos y la ronda para las dos personas.</p>
+      <div class="dialog-actions">
+        <button value="cancel" class="secondary">Cancelar</button>
+        <button value="confirm" class="reset">Sí, reiniciar</button>
+      </div>
+    </form>
+  </dialog>
+
+  <!-- Firebase SDK: se carga desde Google; no necesitas instalarlo en Windows. -->
+  <script type="module" src="app.js"></script>
+</body>
+</html>
