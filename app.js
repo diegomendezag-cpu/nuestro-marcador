@@ -138,18 +138,6 @@ function bind() {
     }
   };
 
-  $("accent").onchange = e => {
-    document.body.classList.remove(
-      "accent-lavender",
-      "accent-peach",
-      "accent-mint"
-    );
-
-    if (e.target.value !== "rose") {
-      document.body.classList.add(`accent-${e.target.value}`);
-    }
-  };
-}
 
 bind();
 render();
